@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "BUILTIN_SELF_SERVER",
+    "Type": 0,
+    "Pattern": "zyzmczmc.xyz",
+    "Action": 0,
+    "Priority": -1000,
+    "Enabled": true,
+    "Description": "[内置] 程序服务器直连"
+  },
+  {
+    "Id": "BUILTIN_ALIYUN",
+    "Type": 2,
+    "Pattern": "*.aliyuncs.com",
+    "Action": 0,
+    "Priority": -999,
+    "Enabled": true,
+    "Description": "[内置] 阿里云服务直连"
+  },
+  {
+    "Id": "BUILTIN_LOCALHOST",
+    "Type": 0,
+    "Pattern": "localhost",
+    "Action": 0,
+    "Priority": -998,
+    "Enabled": true,
+    "Description": "[内置] 本地服务直连"
+  },
+  {
+    "Id": "BUILTIN_LOCAL_IP",
+    "Type": 2,
+    "Pattern": "127.*",
+    "Action": 0,
+    "Priority": -997,
+    "Enabled": true,
+    "Description": "[内置] 本地IP直连"
+  }
+]

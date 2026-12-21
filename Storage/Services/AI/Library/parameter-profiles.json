@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "default",
+    "Name": "\u9ED8\u8BA4\u53C2\u6570",
+    "Temperature": 0.7,
+    "MaxTokens": 0,
+    "TopP": 1,
+    "FrequencyPenalty": 0.1,
+    "PresencePenalty": 0,
+    "RateLimitRPM": 0,
+    "RateLimitTPM": 0,
+    "MaxConcurrency": 5,
+    "Seed": "",
+    "StopSequences": "",
+    "RetryCount": 3,
+    "TimeoutSeconds": 30,
+    "ReasoningEffort": "",
+    "ThinkingEnabled": null
+  }
+]

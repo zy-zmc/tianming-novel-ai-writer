@@ -1,0 +1,1057 @@
+﻿2026-12-21 21:24:46.206 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.209 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.209 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.210 D StoragePathHelper| 创建目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert
+.210 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.211 I AlertService| 已订阅 API 调用记录事件
+.215 I AppLockSettings| init
+.216 D 启动| 初始化主题系统...
+.283 D ThemeManager| 主题切换成功: Linear
+.283 I 主题| 当前主题: Linear 极简
+.285 D 启动| 显示启动进度窗口...
+.381 D SplashWindow| 启动进度窗口已初始化
+.500 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.527 D BootstrapManager| [1/16] 执行任务: 模块服务
+.528 D DI| 依赖注入容器已初始化
+.538 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.549 D ProjectManager| 启动时同步当前项目: 默认项目
+.550 D AIService| AI核心服务已初始化
+.568 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.569 D PromptService| 合并系统内置模板: 37 个
+.570 D PromptService| 自动绑定CategoryId: 业务提示词 -> CBIZ8PROMPT01
+.571 D PromptService| 已种子业务提示词默认模板: DT5666NDMRC6A
+.583 I ModelService| 初始化参数模板文件: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Services\AI\Library\parameter-profiles.json
+.588 D ModelService| 同步providers.json: 2个供应商
+.590 D ModelService| 加载供应商: 2个
+.601 D DI| 所有模块服务初始化完成
+.601 D BootstrapManager| 任务完成: 模块服务
+.603 D 生成参数| 生成参数已从本地存储加载
+.604 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.606 D 代理| 代理配置已加载
+.606 D Bootstrap| UIResolutionService 已激活
+.607 D WindowsNotification| Windows原生通知已禁用
+.607 D SystemIntegration| 设置已加载并应用
+.607 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.607 D UIResolution| 配置文件不存在，使用默认设置
+.608 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.608 D Reconciler| 开始一致性对账...
+.608 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.608 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.608 D 字体| UI字体: Microsoft YaHei UI 14px
+.608 D Reconciler| GuideManager pending flush 已检查/恢复
+.609 D TimeScheduleService| 初始化完成
+.609 D Bootstrap| TimeScheduleService 已激活
+.610 D SystemThemeMonitor| 初始化完成
+.610 D SceneDetector| 初始化完成
+.610 D SystemFollowController| 初始化完成
+.610 D Bootstrap| SystemFollowController 已激活
+.612 I LocaleSettings| async loaded
+.612 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.612 D Bootstrap| LocaleService 已激活
+.620 D VersionTracking| 检测到项目变化，已异步重载版本注册表（乐观读）
+.621 D VersionTracking| 模块版本自增: PromptManagement → 1
+.623 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.623 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.625 D Reconciler| 对账完成: 所有数据一致，无需修复
+.625 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.626 D 预热| 会话索引已加载: 0个
+.627 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.642 I SKChatService| 初始化
+.643 D SKChatService| SK对话服务已初始化
+.643 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.645 D ChangeDetectionService| manifest.json不存在，从未打包
+.648 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.650 D GuideContextService| 缓存初始化完成（并行加载）
+.653 D DataIndexService| 索引初始化完成: 0 个实体
+.653 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.663 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.664 D UIStateCache| UI状态预热完成
+.664 D AppLock| 自动锁定定时器已启动
+.664 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.664 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.664 D BootstrapManager| 所有启动任务执行完成
+:47.173 D 启动| 所有任务完成，显示主窗口...
+.242 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.308 D EditorPanel| 初始化主页视图: 显示仪表盘
+.347 D SKChatService| 切换模式: Edit, Filter=False
+.348 I SKConversationViewModel| 启动：无历史会话
+.350 D SKConversationViewModel| 初始化完成
+.355 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.359 D 组件| 3栏布局初始化...
+.359 D 组件| 3栏布局初始化完成
+.491 D TrayIcon| 托盘图标已创建
+.491 D TrayIcon| 托盘图标已初始化
+.491 D 主窗口| 托盘图标服务已初始化
+.492 I AppLock| init ok
+.615 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.616 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.660 D 启动| 程序启动完成
+:48.755 D NotificationHistorySettings| 数据已延迟加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\Notifications\NotificationManagement\NotificationHistory\notification_history.json
+:49.108 D ContentViewModel| 初始化正文模块
+.109 D ContentViewModel| 刷新所有模块状态
+.109 D ChangeDetectionService| 刷新所有模块变更状态
+.110 D NavigationConfigParser| 已从硬编码加载 23 个模块配置
+.113 D ChangeDetectionService| 刷新完成，共4个模块
+.114 D ChangeDetectionService| 模块启用状态已更新: Design/GlobalSettings = True
+.115 D ChangeDetectionService| 模块启用状态已更新: Design/Elements = True
+.115 D ChangeDetectionService| 模块启用状态已更新: Generate/GlobalSettings = True
+.115 D ChangeDetectionService| 模块启用状态已更新: Generate/Elements = True
+.135 D GuideContextService| 指导文件不存在: content_guide.json
+.207 I ProviderLogoHelper| 嵌入加载 Logo 映射: 131 条
+.258 D ModelManagement| 模型管理视图已加载（方案2标准）
+.724 D UsageStatistics| 视图已加载
+.835 D UsageStatistics| 统计数据已刷新
+:50.899 D PromptManagement| 提示词管理视图已加载
+.904 D VersionTestingViewModel| 读取提示词缓存成功，共 38 个提示词
+.904 D VersionTestingService| 数据文件不存在，初始化空列表
+.905 D VersionTestingViewModel| 获取分类数据，共 34 个分类
+.905 D VersionTestingViewModel| 当前提示词缓存数量: 38
+.906 D VersionTestingViewModel| 构建树形数据完成，顶级节点数: 4
+.921 D VersionTesting| 提示词版本测试视图已加载
+.921 D UIPreWarm| 优先视图预创建完成，共 20 个
+:58.921 D SKChatService| 切换模式: Agent, Filter=False
+.923 D ConversationPanel| 切换对话模式: Agent
+2026-12-21 21:25:01.554 D UnifiedWindow| 窗口状态已加载 - 位置: (360, 50.400000000000006), 大小: 1400x1000, 模式: Settings, Tab: SystemSettings
+.578 D ThreeColumnLayout| 打开工作台窗口
+:02.678 D ValidationSummaryService| 加载数据: 0 条
+.679 D UnifiedValidationService| 初始化完成
+.844 I ApiService| init
+.863 D UIPreWarm| 弹窗/控件/模板预热完成
+:03.256 D UIPreWarm| Pre-JIT 完成: 190 类型, 8219 方法
+:04.147 D ShortStoryBlueprintViewModel| 业务导航双击激活：IsDeleteAllActive=true
+:07.169 D UnifiedWindow| 窗口设置已更新
+.169 D UnifiedWindow| 窗口状态已保存 - 位置: (360, 50.400000000000006), 大小: 1400x1000, 模式: Writing
+.321 D UnifiedWindow| 窗口设置已保存: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+2026-12-21 21:33:26.512 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.514 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.514 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.515 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.515 I AlertService| 已订阅 API 调用记录事件
+.518 I AppLockSettings| init
+.519 D 启动| 初始化主题系统...
+.581 D ThemeManager| 主题切换成功: Linear
+.581 I 主题| 当前主题: Linear 极简
+.582 D 启动| 显示启动进度窗口...
+.675 D SplashWindow| 启动进度窗口已初始化
+.780 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.811 D BootstrapManager| [1/16] 执行任务: 模块服务
+.811 D DI| 依赖注入容器已初始化
+.819 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.822 D ProjectManager| 启动时同步当前项目: 默认项目
+.824 D AIService| AI核心服务已初始化
+.826 D AIService| 加载供应商: 2个
+.827 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.845 D ModelService| 加载供应商: 2个
+.857 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.857 D PromptService| 合并系统内置模板: 37 个
+.858 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.858 D DI| 所有模块服务初始化完成
+.858 D BootstrapManager| 任务完成: 模块服务
+.860 D 生成参数| 生成参数已从本地存储加载
+.860 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.861 D 代理| 代理配置已加载
+.861 D Bootstrap| UIResolutionService 已激活
+.862 D WindowsNotification| Windows原生通知已禁用
+.862 D SystemIntegration| 设置已加载并应用
+.862 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.862 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.862 D UIResolution| 配置文件不存在，使用默认设置
+.863 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.863 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.863 D 字体| UI字体: Microsoft YaHei UI 14px
+.863 D Reconciler| 开始一致性对账...
+.863 D Reconciler| GuideManager pending flush 已检查/恢复
+.863 D TimeScheduleService| 初始化完成
+.864 D Bootstrap| TimeScheduleService 已激活
+.864 D SystemThemeMonitor| 初始化完成
+.864 D SceneDetector| 初始化完成
+.864 D SystemFollowController| 初始化完成
+.864 D Bootstrap| SystemFollowController 已激活
+.866 I LocaleSettings| async loaded
+.866 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.866 D Bootstrap| LocaleService 已激活
+.877 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.878 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.879 D Reconciler| 对账完成: 所有数据一致，无需修复
+.879 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.880 D 预热| 会话索引已加载: 0个
+.881 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.890 I SKChatService| 初始化
+.890 D SKChatService| SK对话服务已初始化
+.890 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.892 D ChangeDetectionService| manifest.json不存在，从未打包
+.895 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.895 D GuideContextService| 缓存初始化完成（并行加载）
+.897 D DataIndexService| 索引初始化完成: 0 个实体
+.898 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.911 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.911 D UIStateCache| UI状态预热完成
+.912 D AppLock| 自动锁定定时器已启动
+.912 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.912 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.912 D BootstrapManager| 所有启动任务执行完成
+:27.422 D 启动| 所有任务完成，显示主窗口...
+.472 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.525 D EditorPanel| 初始化主页视图: 显示仪表盘
+.559 D SKChatService| 切换模式: Edit, Filter=False
+.560 I SKConversationViewModel| 启动：无历史会话
+.561 D SKConversationViewModel| 初始化完成
+.563 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.568 D 组件| 3栏布局初始化...
+.568 D 组件| 3栏布局初始化完成
+.610 D TrayIcon| 托盘图标已创建
+.610 D TrayIcon| 托盘图标已初始化
+.610 D 主窗口| 托盘图标服务已初始化
+.610 I AppLock| init ok
+.716 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.717 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.759 D 启动| 程序启动完成
+:30.987 D NotificationHistorySettings| 数据已延迟加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\Notifications\NotificationManagement\NotificationHistory\notification_history.json
+:31.331 D ContentViewModel| 初始化正文模块
+.332 D ContentViewModel| 刷新所有模块状态
+.332 D ChangeDetectionService| 刷新所有模块变更状态
+.334 D NavigationConfigParser| 已从硬编码加载 23 个模块配置
+.336 D ChangeDetectionService| 刷新完成，共4个模块
+.338 D ChangeDetectionService| 模块启用状态已更新: Design/GlobalSettings = True
+.338 D ChangeDetectionService| 模块启用状态已更新: Design/Elements = True
+.338 D ChangeDetectionService| 模块启用状态已更新: Generate/GlobalSettings = True
+.338 D ChangeDetectionService| 模块启用状态已更新: Generate/Elements = True
+.438 D GuideContextService| 指导文件不存在: content_guide.json
+.594 I ProviderLogoHelper| 嵌入加载 Logo 映射: 131 条
+.629 D ModelManagement| 模型管理视图已加载（方案2标准）
+.648 D UsageStatistics| 视图已加载
+.658 D UsageStatistics| 统计数据已刷新
+:32.463 D PromptManagement| 提示词管理视图已加载
+.740 D VersionTestingViewModel| 读取提示词缓存成功，共 38 个提示词
+.741 D VersionTestingService| 数据文件不存在，初始化空列表
+.742 D VersionTestingViewModel| 获取分类数据，共 34 个分类
+.742 D VersionTestingViewModel| 当前提示词缓存数量: 38
+.743 D VersionTestingViewModel| 构建树形数据完成，顶级节点数: 4
+.754 D VersionTesting| 提示词版本测试视图已加载
+.754 D UIPreWarm| 优先视图预创建完成，共 20 个
+2026-12-21 21:47:30.085 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.088 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.088 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.089 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.089 I AlertService| 已订阅 API 调用记录事件
+.093 I AppLockSettings| init
+.093 D 启动| 初始化主题系统...
+.160 D ThemeManager| 主题切换成功: Linear
+.160 I 主题| 当前主题: Linear 极简
+.161 D 启动| 显示启动进度窗口...
+.256 D SplashWindow| 启动进度窗口已初始化
+.370 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.398 D BootstrapManager| [1/16] 执行任务: 模块服务
+.399 D DI| 依赖注入容器已初始化
+.407 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.411 D ProjectManager| 启动时同步当前项目: 默认项目
+.412 D AIService| AI核心服务已初始化
+.415 D AIService| 加载供应商: 2个
+.415 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.434 D ModelService| 加载供应商: 2个
+.448 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.448 D PromptService| 合并系统内置模板: 37 个
+.448 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.449 D DI| 所有模块服务初始化完成
+.449 D BootstrapManager| 任务完成: 模块服务
+.451 D 生成参数| 生成参数已从本地存储加载
+.453 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.454 D Bootstrap| UIResolutionService 已激活
+.454 D 代理| 代理配置已加载
+.455 D WindowsNotification| Windows原生通知已禁用
+.455 D SystemIntegration| 设置已加载并应用
+.455 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.455 D Reconciler| 开始一致性对账...
+.456 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.456 D Reconciler| GuideManager pending flush 已检查/恢复
+.456 D UIResolution| 配置文件不存在，使用默认设置
+.456 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.456 D 字体| UI字体: Microsoft YaHei UI 14px
+.456 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.457 D TimeScheduleService| 初始化完成
+.457 D Bootstrap| TimeScheduleService 已激活
+.457 D SystemThemeMonitor| 初始化完成
+.457 D SceneDetector| 初始化完成
+.458 D SystemFollowController| 初始化完成
+.458 D Bootstrap| SystemFollowController 已激活
+.460 I LocaleSettings| async loaded
+.460 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.461 D Bootstrap| LocaleService 已激活
+.471 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.471 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.473 D Reconciler| 对账完成: 所有数据一致，无需修复
+.473 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.474 D 预热| 会话索引已加载: 0个
+.475 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.476 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.485 I SKChatService| 初始化
+.486 D SKChatService| SK对话服务已初始化
+.486 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.488 D ChangeDetectionService| manifest.json不存在，从未打包
+.491 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.492 D GuideContextService| 缓存初始化完成（并行加载）
+.494 D DataIndexService| 索引初始化完成: 0 个实体
+.496 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.510 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.510 D UIStateCache| UI状态预热完成
+.510 D AppLock| 自动锁定定时器已启动
+.511 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.511 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.511 D BootstrapManager| 所有启动任务执行完成
+:31.024 D 启动| 所有任务完成，显示主窗口...
+.072 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.131 D EditorPanel| 初始化主页视图: 显示仪表盘
+.165 D SKChatService| 切换模式: Edit, Filter=False
+.165 I SKConversationViewModel| 启动：无历史会话
+.167 D SKConversationViewModel| 初始化完成
+.169 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.174 D 组件| 3栏布局初始化...
+.174 D 组件| 3栏布局初始化完成
+.218 D TrayIcon| 托盘图标已创建
+.218 D TrayIcon| 托盘图标已初始化
+.218 D 主窗口| 托盘图标服务已初始化
+.220 I AppLock| init ok
+.330 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.331 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.373 D 命令行| 调试模式已启用
+.373 D 启动| 程序启动完成
+:32.810 D NotificationHistorySettings| 数据已延迟加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\Notifications\NotificationManagement\NotificationHistory\notification_history.json
+:33.521 D ContentViewModel| 初始化正文模块
+.521 D ContentViewModel| 刷新所有模块状态
+.522 D ChangeDetectionService| 刷新所有模块变更状态
+.523 D NavigationConfigParser| 已从硬编码加载 23 个模块配置
+.526 D ChangeDetectionService| 刷新完成，共4个模块
+.529 D ChangeDetectionService| 模块启用状态已更新: Design/GlobalSettings = True
+.529 D ChangeDetectionService| 模块启用状态已更新: Design/Elements = True
+.529 D ChangeDetectionService| 模块启用状态已更新: Generate/GlobalSettings = True
+.529 D ChangeDetectionService| 模块启用状态已更新: Generate/Elements = True
+.569 D GuideContextService| 指导文件不存在: content_guide.json
+.613 I ProviderLogoHelper| 嵌入加载 Logo 映射: 131 条
+.664 D ModelManagement| 模型管理视图已加载（方案2标准）
+:34.265 D UsageStatistics| 视图已加载
+.582 D UsageStatistics| 统计数据已刷新
+:35.083 D PromptManagement| 提示词管理视图已加载
+2026-12-21 21:50:43.953 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.955 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.955 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.956 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.956 I AlertService| 已订阅 API 调用记录事件
+.960 I AppLockSettings| init
+.985 D 启动| 初始化主题系统...
+:44.055 D ThemeManager| 主题切换成功: Linear
+.055 I 主题| 当前主题: Linear 极简
+.056 D 启动| 显示启动进度窗口...
+.152 D SplashWindow| 启动进度窗口已初始化
+.276 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.309 D BootstrapManager| [1/16] 执行任务: 模块服务
+.310 D DI| 依赖注入容器已初始化
+.318 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.321 D ProjectManager| 启动时同步当前项目: 默认项目
+.322 D AIService| AI核心服务已初始化
+.326 D AIService| 加载供应商: 2个
+.326 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.343 D ModelService| 加载供应商: 2个
+.356 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.356 D PromptService| 合并系统内置模板: 37 个
+.357 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.357 D DI| 所有模块服务初始化完成
+.357 D BootstrapManager| 任务完成: 模块服务
+.359 D 生成参数| 生成参数已从本地存储加载
+.359 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.360 D 代理| 代理配置已加载
+.360 D Bootstrap| UIResolutionService 已激活
+.361 D WindowsNotification| Windows原生通知已禁用
+.361 D Reconciler| 开始一致性对账...
+.361 D SystemIntegration| 设置已加载并应用
+.361 D UIResolution| 配置文件不存在，使用默认设置
+.361 D Reconciler| GuideManager pending flush 已检查/恢复
+.361 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.362 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.362 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.362 D 字体| UI字体: Microsoft YaHei UI 14px
+.362 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.363 D TimeScheduleService| 初始化完成
+.363 D Bootstrap| TimeScheduleService 已激活
+.363 D SystemThemeMonitor| 初始化完成
+.363 D SceneDetector| 初始化完成
+.364 D SystemFollowController| 初始化完成
+.364 D Bootstrap| SystemFollowController 已激活
+.365 I LocaleSettings| async loaded
+.365 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.366 D Bootstrap| LocaleService 已激活
+.376 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.376 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.378 D Reconciler| 对账完成: 所有数据一致，无需修复
+.378 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.379 D 预热| 会话索引已加载: 0个
+.379 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.380 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.388 I SKChatService| 初始化
+.389 D SKChatService| SK对话服务已初始化
+.389 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.390 D ChangeDetectionService| manifest.json不存在，从未打包
+.393 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.394 D GuideContextService| 缓存初始化完成（并行加载）
+.396 D DataIndexService| 索引初始化完成: 0 个实体
+.398 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.410 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.410 D UIStateCache| UI状态预热完成
+.411 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.411 D AppLock| 自动锁定定时器已启动
+.411 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.411 D BootstrapManager| 所有启动任务执行完成
+.922 D 启动| 所有任务完成，显示主窗口...
+.966 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+:45.017 D EditorPanel| 初始化主页视图: 显示仪表盘
+.049 D SKChatService| 切换模式: Edit, Filter=False
+.049 I SKConversationViewModel| 启动：无历史会话
+.051 D SKConversationViewModel| 初始化完成
+.053 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.057 D 组件| 3栏布局初始化...
+.057 D 组件| 3栏布局初始化完成
+.098 D TrayIcon| 托盘图标已创建
+.098 D TrayIcon| 托盘图标已初始化
+.098 D 主窗口| 托盘图标服务已初始化
+.100 I AppLock| init ok
+.203 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.205 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.245 D 命令行| 调试模式已启用
+.245 D 启动| 程序启动完成
+:47.850 D NotificationHistorySettings| 数据已延迟加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\Notifications\NotificationManagement\NotificationHistory\notification_history.json
+2026-12-21 21:53:57.283 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.285 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.285 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.286 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.286 I AlertService| 已订阅 API 调用记录事件
+.290 I AppLockSettings| init
+.291 D 启动| 初始化主题系统...
+.354 D ThemeManager| 主题切换成功: Linear
+.354 I 主题| 当前主题: Linear 极简
+.355 D 启动| 显示启动进度窗口...
+.450 D SplashWindow| 启动进度窗口已初始化
+.572 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.599 D BootstrapManager| [1/16] 执行任务: 模块服务
+.600 D DI| 依赖注入容器已初始化
+.607 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.618 D ProjectManager| 启动时同步当前项目: 默认项目
+.619 D AIService| AI核心服务已初始化
+.622 D AIService| 加载供应商: 2个
+.622 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.641 D ModelService| 加载供应商: 2个
+.655 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.655 D PromptService| 合并系统内置模板: 37 个
+.655 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.657 D DI| 所有模块服务初始化完成
+.657 D BootstrapManager| 任务完成: 模块服务
+.658 D 生成参数| 生成参数已从本地存储加载
+.660 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.661 D 代理| 代理配置已加载
+.661 D Bootstrap| UIResolutionService 已激活
+.662 D WindowsNotification| Windows原生通知已禁用
+.662 D SystemIntegration| 设置已加载并应用
+.662 D UIResolution| 配置文件不存在，使用默认设置
+.663 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.663 D Reconciler| 开始一致性对账...
+.663 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.663 D Reconciler| GuideManager pending flush 已检查/恢复
+.663 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.663 D 字体| UI字体: Microsoft YaHei UI 14px
+.664 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.664 D TimeScheduleService| 初始化完成
+.665 D Bootstrap| TimeScheduleService 已激活
+.665 D SystemThemeMonitor| 初始化完成
+.665 D SceneDetector| 初始化完成
+.665 D SystemFollowController| 初始化完成
+.665 D Bootstrap| SystemFollowController 已激活
+.667 I LocaleSettings| async loaded
+.667 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.667 D Bootstrap| LocaleService 已激活
+.677 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.677 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.679 D Reconciler| 对账完成: 所有数据一致，无需修复
+.679 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.680 D 预热| 会话索引已加载: 0个
+.680 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.681 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.690 I SKChatService| 初始化
+.690 D SKChatService| SK对话服务已初始化
+.690 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.692 D ChangeDetectionService| manifest.json不存在，从未打包
+.695 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.696 D GuideContextService| 缓存初始化完成（并行加载）
+.698 D DataIndexService| 索引初始化完成: 0 个实体
+.699 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.712 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.712 D UIStateCache| UI状态预热完成
+.713 D AppLock| 自动锁定定时器已启动
+.713 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.713 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.713 D BootstrapManager| 所有启动任务执行完成
+2026-12-21 21:55:13.976 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.979 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.979 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.980 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.980 I AlertService| 已订阅 API 调用记录事件
+.983 I AppLockSettings| init
+.984 D 启动| 初始化主题系统...
+:14.043 D ThemeManager| 主题切换成功: Linear
+.043 I 主题| 当前主题: Linear 极简
+.044 D 启动| 显示启动进度窗口...
+.133 D SplashWindow| 启动进度窗口已初始化
+.243 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.273 D BootstrapManager| [1/16] 执行任务: 模块服务
+.273 D DI| 依赖注入容器已初始化
+.281 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.284 D ProjectManager| 启动时同步当前项目: 默认项目
+.285 D AIService| AI核心服务已初始化
+.288 D AIService| 加载供应商: 2个
+.288 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.305 D ModelService| 加载供应商: 2个
+.317 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.317 D PromptService| 合并系统内置模板: 37 个
+.317 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.318 D DI| 所有模块服务初始化完成
+.318 D BootstrapManager| 任务完成: 模块服务
+.319 D 生成参数| 生成参数已从本地存储加载
+.320 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.321 D 代理| 代理配置已加载
+.321 D Bootstrap| UIResolutionService 已激活
+.321 D WindowsNotification| Windows原生通知已禁用
+.322 D SystemIntegration| 设置已加载并应用
+.322 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.322 D UIResolution| 配置文件不存在，使用默认设置
+.322 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.323 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.323 D 字体| UI字体: Microsoft YaHei UI 14px
+.323 D Reconciler| 开始一致性对账...
+.323 D TimeScheduleService| 初始化完成
+.323 D Reconciler| GuideManager pending flush 已检查/恢复
+.324 D Bootstrap| TimeScheduleService 已激活
+.324 D SystemThemeMonitor| 初始化完成
+.324 D SceneDetector| 初始化完成
+.324 D SystemFollowController| 初始化完成
+.324 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.324 D Bootstrap| SystemFollowController 已激活
+.326 I LocaleSettings| async loaded
+.327 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.327 D Bootstrap| LocaleService 已激活
+.337 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.338 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.339 D Reconciler| 对账完成: 所有数据一致，无需修复
+.339 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.340 D 预热| 会话索引已加载: 0个
+.340 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.341 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.349 I SKChatService| 初始化
+.349 D SKChatService| SK对话服务已初始化
+.349 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.351 D ChangeDetectionService| manifest.json不存在，从未打包
+.354 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.355 D GuideContextService| 缓存初始化完成（并行加载）
+.357 D DataIndexService| 索引初始化完成: 0 个实体
+.358 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.370 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.370 D UIStateCache| UI状态预热完成
+.371 D AppLock| 自动锁定定时器已启动
+.371 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.371 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.371 D BootstrapManager| 所有启动任务执行完成
+2026-12-21 21:57:34.752 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.754 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.754 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.755 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.755 I AlertService| 已订阅 API 调用记录事件
+.758 I AppLockSettings| init
+.759 D 启动| 初始化主题系统...
+.821 D ThemeManager| 主题切换成功: Linear
+.821 I 主题| 当前主题: Linear 极简
+.822 D 启动| 显示启动进度窗口...
+.912 D SplashWindow| 启动进度窗口已初始化
+:35.031 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.058 D BootstrapManager| [1/16] 执行任务: 模块服务
+.058 D DI| 依赖注入容器已初始化
+.066 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.069 D ProjectManager| 启动时同步当前项目: 默认项目
+.070 D AIService| AI核心服务已初始化
+.073 D AIService| 加载供应商: 2个
+.073 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.090 D ModelService| 加载供应商: 2个
+.103 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.103 D PromptService| 合并系统内置模板: 37 个
+.103 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.103 D DI| 所有模块服务初始化完成
+.103 D BootstrapManager| 任务完成: 模块服务
+.105 D 生成参数| 生成参数已从本地存储加载
+.106 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.108 D Bootstrap| UIResolutionService 已激活
+.108 D 代理| 代理配置已加载
+.108 D WindowsNotification| Windows原生通知已禁用
+.108 D SystemIntegration| 设置已加载并应用
+.108 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.109 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.109 D UIResolution| 配置文件不存在，使用默认设置
+.109 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.109 D 字体| UI字体: Microsoft YaHei UI 14px
+.109 D Reconciler| 开始一致性对账...
+.110 D TimeScheduleService| 初始化完成
+.110 D Reconciler| GuideManager pending flush 已检查/恢复
+.110 D Bootstrap| TimeScheduleService 已激活
+.110 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.110 D SystemThemeMonitor| 初始化完成
+.110 D SceneDetector| 初始化完成
+.110 D SystemFollowController| 初始化完成
+.110 D Bootstrap| SystemFollowController 已激活
+.112 I LocaleSettings| async loaded
+.112 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.112 D Bootstrap| LocaleService 已激活
+.124 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.124 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.125 D Reconciler| 对账完成: 所有数据一致，无需修复
+.125 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.126 D 预热| 会话索引已加载: 0个
+.127 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.127 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.135 I SKChatService| 初始化
+.135 D SKChatService| SK对话服务已初始化
+.136 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.137 D ChangeDetectionService| manifest.json不存在，从未打包
+.140 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.141 D GuideContextService| 缓存初始化完成（并行加载）
+.143 D DataIndexService| 索引初始化完成: 0 个实体
+.144 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.156 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.157 D UIStateCache| UI状态预热完成
+.157 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.157 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.157 D AppLock| 自动锁定定时器已启动
+.157 D BootstrapManager| 所有启动任务执行完成
+.679 D 启动| 所有任务完成，显示主窗口...
+.723 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.771 D EditorPanel| 初始化主页视图: 显示仪表盘
+.802 D SKChatService| 切换模式: Edit, Filter=False
+.802 I SKConversationViewModel| 启动：无历史会话
+.803 D SKConversationViewModel| 初始化完成
+.805 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.810 D 组件| 3栏布局初始化...
+.810 D 组件| 3栏布局初始化完成
+.849 D TrayIcon| 托盘图标已创建
+.849 D TrayIcon| 托盘图标已初始化
+.849 D 主窗口| 托盘图标服务已初始化
+.851 I AppLock| init ok
+.955 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.955 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.994 D 命令行| 调试模式已启用
+.994 D 启动| 程序启动完成
+2026-12-21 22:00:57.233 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.235 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.236 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.236 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.236 I AlertService| 已订阅 API 调用记录事件
+.239 I AppLockSettings| init
+.240 D 启动| 初始化主题系统...
+.301 D ThemeManager| 主题切换成功: Linear
+.301 I 主题| 当前主题: Linear 极简
+.302 D 启动| 显示启动进度窗口...
+.392 D SplashWindow| 启动进度窗口已初始化
+.498 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.532 D BootstrapManager| [1/16] 执行任务: 模块服务
+.533 D DI| 依赖注入容器已初始化
+.541 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.545 D ProjectManager| 启动时同步当前项目: 默认项目
+.546 D AIService| AI核心服务已初始化
+.549 D AIService| 加载供应商: 2个
+.549 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.567 D ModelService| 加载供应商: 2个
+.579 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.579 D PromptService| 合并系统内置模板: 37 个
+.579 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.579 D DI| 所有模块服务初始化完成
+.580 D BootstrapManager| 任务完成: 模块服务
+.581 D 生成参数| 生成参数已从本地存储加载
+.582 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.583 D 代理| 代理配置已加载
+.583 D Bootstrap| UIResolutionService 已激活
+.584 D WindowsNotification| Windows原生通知已禁用
+.584 D SystemIntegration| 设置已加载并应用
+.584 D Reconciler| 开始一致性对账...
+.585 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.585 D UIResolution| 配置文件不存在，使用默认设置
+.585 D Reconciler| GuideManager pending flush 已检查/恢复
+.585 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.585 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.585 D 字体| UI字体: Microsoft YaHei UI 14px
+.586 D TimeScheduleService| 初始化完成
+.586 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.586 D Bootstrap| TimeScheduleService 已激活
+.586 D SystemThemeMonitor| 初始化完成
+.586 D SceneDetector| 初始化完成
+.587 D SystemFollowController| 初始化完成
+.587 D Bootstrap| SystemFollowController 已激活
+.588 I LocaleSettings| async loaded
+.588 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.588 D Bootstrap| LocaleService 已激活
+.599 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.599 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.601 D Reconciler| 对账完成: 所有数据一致，无需修复
+.601 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.602 D 预热| 会话索引已加载: 0个
+.602 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.603 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.611 I SKChatService| 初始化
+.611 D SKChatService| SK对话服务已初始化
+.612 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.613 D ChangeDetectionService| manifest.json不存在，从未打包
+.616 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.617 D GuideContextService| 缓存初始化完成（并行加载）
+.619 D DataIndexService| 索引初始化完成: 0 个实体
+.621 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.633 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.633 D UIStateCache| UI状态预热完成
+.633 D AppLock| 自动锁定定时器已启动
+.633 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.633 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.634 D BootstrapManager| 所有启动任务执行完成
+2026-12-21 22:06:44.588 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.590 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.591 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.591 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.591 I AlertService| 已订阅 API 调用记录事件
+.595 I AppLockSettings| init
+.615 D 启动| 初始化主题系统...
+.676 D ThemeManager| 主题切换成功: Linear
+.676 I 主题| 当前主题: Linear 极简
+.677 D 启动| 显示启动进度窗口...
+.766 D SplashWindow| 启动进度窗口已初始化
+.873 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.900 D BootstrapManager| [1/16] 执行任务: 模块服务
+.901 D DI| 依赖注入容器已初始化
+.908 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.912 D ProjectManager| 启动时同步当前项目: 默认项目
+.912 D AIService| AI核心服务已初始化
+.915 D AIService| 加载供应商: 2个
+.915 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.932 D ModelService| 加载供应商: 2个
+.944 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.944 D PromptService| 合并系统内置模板: 37 个
+.945 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.945 D DI| 所有模块服务初始化完成
+.945 D BootstrapManager| 任务完成: 模块服务
+.947 D 生成参数| 生成参数已从本地存储加载
+.947 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.948 D 代理| 代理配置已加载
+.948 D Bootstrap| UIResolutionService 已激活
+.949 D WindowsNotification| Windows原生通知已禁用
+.949 D SystemIntegration| 设置已加载并应用
+.949 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.949 D UIResolution| 配置文件不存在，使用默认设置
+.950 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.950 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.950 D 字体| UI字体: Microsoft YaHei UI 14px
+.950 D Reconciler| 开始一致性对账...
+.950 D TimeScheduleService| 初始化完成
+.951 D Reconciler| GuideManager pending flush 已检查/恢复
+.951 D Bootstrap| TimeScheduleService 已激活
+.951 D SystemThemeMonitor| 初始化完成
+.951 D SceneDetector| 初始化完成
+.951 D SystemFollowController| 初始化完成
+.951 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.951 D Bootstrap| SystemFollowController 已激活
+.953 I LocaleSettings| async loaded
+.953 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.953 D Bootstrap| LocaleService 已激活
+.964 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.965 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.966 D Reconciler| 对账完成: 所有数据一致，无需修复
+.966 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.968 D 预热| 会话索引已加载: 0个
+.968 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.968 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.976 I SKChatService| 初始化
+.977 D SKChatService| SK对话服务已初始化
+.977 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.978 D ChangeDetectionService| manifest.json不存在，从未打包
+.981 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.982 D GuideContextService| 缓存初始化完成（并行加载）
+.984 D DataIndexService| 索引初始化完成: 0 个实体
+.985 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.997 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.997 D UIStateCache| UI状态预热完成
+.998 D AppLock| 自动锁定定时器已启动
+.998 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.998 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.998 D BootstrapManager| 所有启动任务执行完成
+:45.514 D 启动| 所有任务完成，显示主窗口...
+.557 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.607 D EditorPanel| 初始化主页视图: 显示仪表盘
+.638 D SKChatService| 切换模式: Edit, Filter=False
+.639 I SKConversationViewModel| 启动：无历史会话
+.640 D SKConversationViewModel| 初始化完成
+.642 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.647 D 组件| 3栏布局初始化...
+.647 D 组件| 3栏布局初始化完成
+.700 D TrayIcon| 托盘图标已创建
+.701 D TrayIcon| 托盘图标已初始化
+.701 D 主窗口| 托盘图标服务已初始化
+.703 I AppLock| init ok
+.814 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.815 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.854 D 命令行| 调试模式已启用
+.854 D 启动| 程序启动完成
+2026-12-21 22:15:57.936 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.938 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.939 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.939 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.939 I AlertService| 已订阅 API 调用记录事件
+.943 I AppLockSettings| init
+.943 D 启动| 初始化主题系统...
+:58.003 D ThemeManager| 主题切换成功: Linear
+.003 I 主题| 当前主题: Linear 极简
+.004 D 启动| 显示启动进度窗口...
+.097 D SplashWindow| 启动进度窗口已初始化
+.216 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.243 D BootstrapManager| [1/16] 执行任务: 模块服务
+.243 D DI| 依赖注入容器已初始化
+.251 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.254 D ProjectManager| 启动时同步当前项目: 默认项目
+.255 D AIService| AI核心服务已初始化
+.258 D AIService| 加载供应商: 2个
+.258 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.275 D ModelService| 加载供应商: 2个
+.287 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.287 D PromptService| 合并系统内置模板: 37 个
+.288 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.288 D DI| 所有模块服务初始化完成
+.288 D BootstrapManager| 任务完成: 模块服务
+.290 D 生成参数| 生成参数已从本地存储加载
+.290 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.291 D 代理| 代理配置已加载
+.292 D Bootstrap| UIResolutionService 已激活
+.292 D WindowsNotification| Windows原生通知已禁用
+.292 D SystemIntegration| 设置已加载并应用
+.293 D Reconciler| 开始一致性对账...
+.293 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.293 D UIResolution| 配置文件不存在，使用默认设置
+.293 D Reconciler| GuideManager pending flush 已检查/恢复
+.293 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.293 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.293 D 字体| UI字体: Microsoft YaHei UI 14px
+.294 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.294 D TimeScheduleService| 初始化完成
+.295 D Bootstrap| TimeScheduleService 已激活
+.295 D SystemThemeMonitor| 初始化完成
+.295 D SceneDetector| 初始化完成
+.295 D SystemFollowController| 初始化完成
+.295 D Bootstrap| SystemFollowController 已激活
+.297 I LocaleSettings| async loaded
+.297 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.297 D Bootstrap| LocaleService 已激活
+.307 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.307 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.308 D Reconciler| 对账完成: 所有数据一致，无需修复
+.308 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.310 D 预热| 会话索引已加载: 0个
+.310 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.310 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.319 I SKChatService| 初始化
+.319 D SKChatService| SK对话服务已初始化
+.319 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.321 D ChangeDetectionService| manifest.json不存在，从未打包
+.324 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.325 D GuideContextService| 缓存初始化完成（并行加载）
+.327 D DataIndexService| 索引初始化完成: 0 个实体
+.328 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.340 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.340 D UIStateCache| UI状态预热完成
+.340 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.340 D AppLock| 自动锁定定时器已启动
+.341 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.341 D BootstrapManager| 所有启动任务执行完成
+.852 D 启动| 所有任务完成，显示主窗口...
+.900 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.951 D EditorPanel| 初始化主页视图: 显示仪表盘
+.984 D SKChatService| 切换模式: Edit, Filter=False
+.984 I SKConversationViewModel| 启动：无历史会话
+.986 D SKConversationViewModel| 初始化完成
+.988 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.993 D 组件| 3栏布局初始化...
+.993 D 组件| 3栏布局初始化完成
+:59.032 D TrayIcon| 托盘图标已创建
+.032 D TrayIcon| 托盘图标已初始化
+.032 D 主窗口| 托盘图标服务已初始化
+.034 I AppLock| init ok
+.133 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.134 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.174 D 命令行| 调试模式已启用
+.174 D 启动| 程序启动完成
+2026-12-21 22:22:38.468 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.470 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.471 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.471 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.471 I AlertService| 已订阅 API 调用记录事件
+.475 I AppLockSettings| init
+.475 D 启动| 初始化主题系统...
+.540 D ThemeManager| 主题切换成功: Linear
+.540 I 主题| 当前主题: Linear 极简
+.541 D 启动| 显示启动进度窗口...
+.633 D SplashWindow| 启动进度窗口已初始化
+.742 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.770 D BootstrapManager| [1/16] 执行任务: 模块服务
+.770 D DI| 依赖注入容器已初始化
+.779 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.782 D ProjectManager| 启动时同步当前项目: 默认项目
+.783 D AIService| AI核心服务已初始化
+.786 D AIService| 加载供应商: 2个
+.786 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.804 D ModelService| 加载供应商: 2个
+.817 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.817 D PromptService| 合并系统内置模板: 37 个
+.817 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.818 D DI| 所有模块服务初始化完成
+.818 D BootstrapManager| 任务完成: 模块服务
+.819 D 生成参数| 生成参数已从本地存储加载
+.821 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.822 D 代理| 代理配置已加载
+.822 D Bootstrap| UIResolutionService 已激活
+.823 D UIResolution| 配置文件不存在，使用默认设置
+.823 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.823 D WindowsNotification| Windows原生通知已禁用
+.823 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.823 D SystemIntegration| 设置已加载并应用
+.824 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.824 D 字体| UI字体: Microsoft YaHei UI 14px
+.824 D Reconciler| 开始一致性对账...
+.825 D Reconciler| GuideManager pending flush 已检查/恢复
+.825 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.825 D TimeScheduleService| 初始化完成
+.826 D Bootstrap| TimeScheduleService 已激活
+.826 D SystemThemeMonitor| 初始化完成
+.826 D SceneDetector| 初始化完成
+.827 D SystemFollowController| 初始化完成
+.827 D Bootstrap| SystemFollowController 已激活
+.829 I LocaleSettings| async loaded
+.829 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.829 D Bootstrap| LocaleService 已激活
+.839 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.840 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.841 D Reconciler| 对账完成: 所有数据一致，无需修复
+.842 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.843 D 预热| 会话索引已加载: 0个
+.843 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.844 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.852 I SKChatService| 初始化
+.853 D SKChatService| SK对话服务已初始化
+.853 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.855 D ChangeDetectionService| manifest.json不存在，从未打包
+.858 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.859 D GuideContextService| 缓存初始化完成（并行加载）
+.861 D DataIndexService| 索引初始化完成: 0 个实体
+.863 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.876 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.876 D UIStateCache| UI状态预热完成
+.877 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.877 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.877 D AppLock| 自动锁定定时器已启动
+.877 D BootstrapManager| 所有启动任务执行完成
+:39.394 D 启动| 所有任务完成，显示主窗口...
+.443 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.496 D EditorPanel| 初始化主页视图: 显示仪表盘
+.530 D SKChatService| 切换模式: Edit, Filter=False
+.530 I SKConversationViewModel| 启动：无历史会话
+.532 D SKConversationViewModel| 初始化完成
+.534 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.539 D 组件| 3栏布局初始化...
+.539 D 组件| 3栏布局初始化完成
+.581 D TrayIcon| 托盘图标已创建
+.581 D TrayIcon| 托盘图标已初始化
+.581 D 主窗口| 托盘图标服务已初始化
+.583 I AppLock| init ok
+.690 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.690 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+.735 D 命令行| 调试模式已启用
+.735 D 启动| 程序启动完成
+2026-12-21 22:23:53.753 D StoragePathHelper| 程序运行目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\
+.755 D StoragePathHelper| [0] 检查: E:\天衍专用\差异\tianming-novel-ai-writer-main\Core\App\bin\Debug\net8.0-windows10.0.19041.0\Storage
+.755 I StoragePathHelper| ✓ 找到项目Storage目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage（父目录特征匹配数: 4）
+.756 D AlertService| 配置文件不存在，使用默认配置: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Modules\AIAssistant\ModelIntegration\Alert\config.json
+.756 I AlertService| 已订阅 API 调用记录事件
+.760 I AppLockSettings| init
+.760 D 启动| 初始化主题系统...
+.823 D ThemeManager| 主题切换成功: Linear
+.823 I 主题| 当前主题: Linear 极简
+.824 D 启动| 显示启动进度窗口...
+.918 D SplashWindow| 启动进度窗口已初始化
+:54.047 D BootstrapManager| 开始执行启动任务，共 16 个任务，5 个批次
+.075 D BootstrapManager| [1/16] 执行任务: 模块服务
+.076 D DI| 依赖注入容器已初始化
+.084 D SplashWindow| 进度更新: 0% - 初始化依赖注入容器和模块服务
+.087 D ProjectManager| 启动时同步当前项目: 默认项目
+.088 D AIService| AI核心服务已初始化
+.091 D AIService| 加载供应商: 2个
+.091 D AIService| 从 ProviderModels 目录加载模型: 0个（来自 0 个文件）
+.109 D ModelService| 加载供应商: 2个
+.122 D PromptService| 嵌入加载系统内置模板: 37 个（来自 37 份 JSON）
+.122 D PromptService| 合并系统内置模板: 37 个
+.122 D PromptService| 业务提示词分类已有 1 个模板，跳过种子
+.123 D DI| 所有模块服务初始化完成
+.123 D BootstrapManager| 任务完成: 模块服务
+.124 D 生成参数| 生成参数已从本地存储加载
+.125 D BootstrapManager| 并行执行批次: 系统集成, 代理配置, 字体配置, 服务激活, 数据对账
+.126 D 代理| 代理配置已加载
+.126 D Bootstrap| UIResolutionService 已激活
+.127 D WindowsNotification| Windows原生通知已禁用
+.127 D SystemIntegration| 设置已加载并应用
+.127 D Reconciler| 开始一致性对账...
+.127 D UIResolution| 配置文件不存在，使用默认设置
+.127 D HolidayLibrary| 初始化完成，已加载2024-2030年节假日数据
+.127 D FontManager| UI字体已应用: Microsoft YaHei UI, 14px (已更新所有比例字体和渲染选项)
+.127 D Reconciler| GuideManager pending flush 已检查/恢复
+.128 D FontManager| 编辑器字体已应用: Consolas, 13px (已更新比例字体)
+.128 D 字体| UI字体: Microsoft YaHei UI 14px
+.128 D ProxyService| 已应用应用内代理（支持规则/代理链），实际来源: 直连
+.128 D TimeScheduleService| 初始化完成
+.129 D Bootstrap| TimeScheduleService 已激活
+.129 D SystemThemeMonitor| 初始化完成
+.129 D SceneDetector| 初始化完成
+.129 D SystemFollowController| 初始化完成
+.129 D Bootstrap| SystemFollowController 已激活
+.131 I LocaleSettings| async loaded
+.131 D LocaleService| 文化区域已应用: zh-CN, 时区=China Standard Time
+.131 D Bootstrap| LocaleService 已激活
+.143 I ChapterEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chapter_embeddings.json
+.144 I ChunkEmbedding| 索引不存在，空载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Config\guides\chunk_embeddings.json
+.145 D Reconciler| 对账完成: 所有数据一致，无需修复
+.145 D BootstrapManager| 并行执行批次: AI服务, 会话索引, 章节索引
+.146 D 预热| 会话索引已加载: 0个
+.146 D UIStateCache| 右栏状态已缓存: 会话数=0, 显示引导=True
+.147 D SessionManager| 初始化完成，会话目录: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Sessions，当前会话: (无)
+.157 I SKChatService| 初始化
+.157 D SKChatService| SK对话服务已初始化
+.157 D BootstrapManager| 并行执行批次: 模型库索引, 对话实体索引, 对话上下文服务
+.159 D ChangeDetectionService| manifest.json不存在，从未打包
+.162 D GuideContextService| 打包文件不存在: Design/globalsettings.json
+.163 D GuideContextService| 缓存初始化完成（并行加载）
+.165 D DataIndexService| 索引初始化完成: 0 个实体
+.167 D QueryRoutingService| 索引初始化完成: 0 个实体名称
+.179 D BootstrapManager| 并行执行批次: UI状态, 密码保护, 内存管理
+.179 D UIStateCache| UI状态预热完成
+.179 D MemoryOptimization| 服务已启动，GC间隔: 5分钟，缓存清理间隔: 10分钟
+.180 D 内存管理| 内存优化服务已启动，已注册缓存清理回调
+.180 D AppLock| 自动锁定定时器已启动
+.180 D BootstrapManager| 所有启动任务执行完成
+.690 D 启动| 所有任务完成，显示主窗口...
+.734 D ChapterListPanel| 加载了 0 个分类, 0 个章节
+.784 D EditorPanel| 初始化主页视图: 显示仪表盘
+.816 D SKChatService| 切换模式: Edit, Filter=False
+.816 I SKConversationViewModel| 启动：无历史会话
+.818 D SKConversationViewModel| 初始化完成
+.820 D ChapterFileWatcher| 开始监听: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Projects\默认项目\Generated\chapters
+.824 D 组件| 3栏布局初始化...
+.824 D 组件| 3栏布局初始化完成
+.865 D TrayIcon| 托盘图标已创建
+.865 D TrayIcon| 托盘图标已初始化
+.865 D 主窗口| 托盘图标服务已初始化
+.867 I AppLock| init ok
+.969 D UnifiedWindow| 窗口设置已加载: E:\天衍专用\差异\tianming-novel-ai-writer-main\Storage\Framework\UI\Windows\UnifiedWindow\window_settings.json
+.970 D MainWindow| 已从共享设置加载窗口状态: (360, 50.400000000000006) 1400x1000, 最大化: False
+:55.010 D 命令行| 调试模式已启用
+.010 D 启动| 程序启动完成

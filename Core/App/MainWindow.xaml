@@ -1,0 +1,27 @@
+<Window x:Class="TM.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        UseLayoutRounding="True"
+        xmlns:fw="clr-namespace:TM.Framework.UI.Windows"
+        x:Name="RootWindow"
+        Title="天命-智能创作"
+        Height="1000"
+        Width="1400"
+        MinHeight="700"
+        MinWidth="1000"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="CanResize"
+        WindowStartupLocation="Manual">
+
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0"
+                      ResizeBorderThickness="15"
+                      CornerRadius="8"
+                      GlassFrameThickness="0"
+                      UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
+
+    <fw:ThreeColumnLayout x:Name="LayoutComponent"/>
+</Window>

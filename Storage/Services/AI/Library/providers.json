@@ -1,0 +1,36 @@
+[
+  {
+    "Id": "tm-model-1",
+    "Name": "\u5929\u547D\u5C0A\u4EAB",
+    "Icon": "Icon.Crown",
+    "LogoPath": null,
+    "Category": "\u5929\u547D\u6A21\u578B",
+    "ApiEndpoint": "",
+    "ModelsEndpoint": "",
+    "ChatEndpoint": null,
+    "EndpointVerifiedAt": null,
+    "EndpointSignature": null,
+    "RequiresApiKey": true,
+    "SupportsStreaming": true,
+    "Description": "",
+    "Order": 0,
+    "DefaultProfileId": "default"
+  },
+  {
+    "Id": "tm-public-1",
+    "Name": "\u5929\u547D\u516C\u76CA",
+    "Icon": "Icon.HeartGreen",
+    "LogoPath": null,
+    "Category": "\u5929\u547D\u6A21\u578B",
+    "ApiEndpoint": "",
+    "ModelsEndpoint": "",
+    "ChatEndpoint": null,
+    "EndpointVerifiedAt": null,
+    "EndpointSignature": null,
+    "RequiresApiKey": true,
+    "SupportsStreaming": true,
+    "Description": "",
+    "Order": 1,
+    "DefaultProfileId": "default"
+  }
+]
