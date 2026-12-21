@@ -1,3 +1,0 @@
-@echo off
-start powershell -NoProfile -ExecutionPolicy Bypass -NoExit -File "%~dp0ต๗สิ\ฦ๔ถฏ_ต๗สิ.ps1"
-
