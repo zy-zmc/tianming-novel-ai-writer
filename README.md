@@ -30,7 +30,7 @@
 
 | 项目 | 项目介绍 | 项目地址 |
 |---|---|---|
-| **天衍** | 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 | [进入仓库](https://github.com/zy-zmc/tianyan) |
+| **天衍** | 新一代 Windows 桌面软件，支持离线写作、卷章规划、AI 创作、追踪账本和全书巡检。 | [进入仓库](https://github.com/zy-zmc/tianyan-novel-ai-writer) |
 | **天命 Skill** | 在 Claude 中配合作品知识库，用创作指令规划、起草和检查长篇小说。 | [进入仓库](https://github.com/zy-zmc/tianming-skill) |
 
 ## 💬 交流群
@@ -245,7 +245,7 @@
 
 ## 🚀 快速开始
 
-在本地打开 [Scripts](Scripts)，先运行编译脚本。编译成功后，再用调试脚本启动。需要直接进入本地写作界面的作者也可了解[天衍](https://github.com/zy-zmc/tianyan)。
+在本地打开 [Scripts](Scripts)，先运行编译脚本。编译成功后，再用调试脚本启动。需要直接进入本地写作界面的作者也可了解[天衍](https://github.com/zy-zmc/tianyan-novel-ai-writer)。
 
 | 入口 | 用途 |
 |---|---|
